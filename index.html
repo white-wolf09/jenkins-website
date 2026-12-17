@@ -1,34 +1,47 @@
-
-!DOCTYPE html
-html
-head
-    titleMy Jenkins Websitetitle
-    style
-        body {
-            font-family Arial;
-            background #f4f4f4;
-            text-align center;
-            padding 100px 20px;
-        }
-
-        .container {
-            background white;
-            padding 40px;
-            border-radius 12px;
-            max-width 600px;
-            margin auto;
-        }
-
-        h1 {
-            color #2563eb;
-        }
-    style
-head
-body
-    div class=container
-        h1Hello, Jenkins!h1
-        pMy first website deployed using CICD.p
-        pGitHub + Jenkins + Dockerp
-    div
-body
-html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Tech Fest</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 16px/1.6 Arial, sans-serif;
+    background: #f1f5f9; color: #18324b; }
+  header { background: #123b56; color: white; padding: 32px 8%; }
+  h1 { margin: 0; }
+  nav a { color: white; margin-right: 20px; }
+  main { max-width: 900px; margin: auto; padding: 24px; }
+  .cards { display: grid; gap: 16px;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+  article, #venue { background: white; padding: 18px;
+    border-radius: 10px; border: 1px solid #dce6ee; }
+  h2, h3 { color: #123b56; margin-top: 0; }
+  footer { text-align: center; padding: 18px; color: #475569; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Campus Tech Fest</h1>
+  <p>Explore technology, teamwork and innovation.</p>
+  <nav><a href="#schedule">Schedule</a><a href="#venue">Venue</a></nav>
+</header>
+<main>
+  <section id="schedule">
+    <h2>Event Schedule</h2>
+    <div class="cards">
+      <article><h3>Git &amp; GitHub</h3><p>10:00 AM</p>
+        <p>Collaborate using version control.</p></article>
+      <article><h3>DevOps Workshop</h3><p>11:00 AM</p>
+        <p>Build an automated CI/CD pipeline.</p></article>
+      <article><h3>Project Showcase</h3><p>1:00 PM</p>
+        <p>Discover student innovations.</p></article>
+    </div>
+  </section>
+  <section id="venue">
+    <h2>Venue</h2><p>Computer Science Lab, Main Campus</p>
+  </section>
+</main>
+<footer>Campus Tech Fest &mdash; Version 1.0</footer>
+</body>
+</html>
